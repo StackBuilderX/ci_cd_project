@@ -9,7 +9,7 @@ on:
 
 jobs:
   test_and_build:
-    runs-on: ubunto-latest
+    runs-on: ubunto-24.04
 
     steps:
       - name: Checkout repository
