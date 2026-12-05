@@ -8,8 +8,8 @@ on:
 
 
 jobs:
-  test_and_build:
-    runs-on: ubunto-24.04
+  Test_and_Build:
+    runs-on: ubunto-latest
 
     steps:
       - name: Checkout repository
