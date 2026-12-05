@@ -1,0 +1,30 @@
+name: express app
+
+on:
+  push:
+    branches:
+      - main
+      - master
+
+
+jobs:
+  test_and_build:
+    runs-on: ubunto-latest
+
+    steps:
+      - name: clone code
+        uses: actions/checkout@v5
+
+      - name: set up node js environment
+        uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      
+      - name: install node js package
+        run: npm install
+
+      # - name: run test
+      #   run: npm run test
+
+      - name: compile source code
+        run: npm run build 
